@@ -42,3 +42,7 @@
 | `monsters/` | Стат-блоки монстров |
 | `hazards/red-rose.md` | Болезнь "Красная Роса" |
 | `magic-items.md` | Магические предметы |
+
+---
+
+**Связанные записи:** [[01-quest-hook]] | [[02-dm-background]] | [[03-travel-and-encounters]] | [[04-finale]] | [[magic-items]]

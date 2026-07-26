@@ -60,3 +60,7 @@
 - **Helm of Underwater Action**
 - **Scroll of Protection from Water**
 - **Wand of Wonder** (7 зарядов)
+
+---
+
+**Связанные записи:** [[npcs/allies]] | [[locations/alchemist-tower]] | [[npcs/domitius]] | [[locations/library]] | [[locations/castle-tur-zhenev]]

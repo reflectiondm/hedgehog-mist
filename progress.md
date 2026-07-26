@@ -41,3 +41,4 @@
 - **2026-07-26**: Project initialized. Plan agreed — LLM-driven conversion, no Python scripts.
 - **2026-07-26**: Batch 1 complete — README, quest hook, DM background, travel & encounters, Baron de Lorch, Father Pavsikakiy, Red Rose, prophetic dream, tavern, local bandits, Magnezius party, Necrorealists.
 - **2026-07-26**: Batch 2 complete — Castle Tour-Genev, Monastery, Library, goblin encounters, goblin clans/items, dead village, alchemist tower, goblin dungeons, trap gauntlet, Domitius, finale. All 22 output files written.
+- **2026-07-26**: Batch 3 — monster cards (goblins, random encounters, undead, special), missing NPCs (allies, Evlampiy expedition, tavern/castle folk).

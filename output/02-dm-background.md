@@ -51,3 +51,7 @@
 ### Третья сила
 
 Кроме того, непонятное в горах привлекло внимание не только властей, но и **Элиота Спенсера** (Eliot Spencer), который тоже отправил туда группу под руководством одного из своих учеников.
+
+---
+
+**Связанные записи:** [[npcs/domitius]] | [[locations/monastery]] | [[locations/library]] | [[hazards/red-rose]] | [[locations/alchemist-tower]] | [[magic-items]]

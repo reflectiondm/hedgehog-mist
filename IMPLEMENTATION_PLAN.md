@@ -82,6 +82,25 @@ First mention of any game term → `Russian text (English Term)`. Examples:
 5. Update `progress.md`
 6. Repeat until all 503 paragraphs processed
 
+## Obsidian Vault Usage
+
+The output directory is structured as an **Obsidian vault** for easy DM navigation.
+
+### Wiki Links
+
+All files use `[[file]]` syntax for cross-references:
+- Between related entities: `[[npcs/baron-de-lorsh]]` → `[[locations/tavern]]`
+- Between locations and their inhabitants
+- Between NPCs and their associated items/monsters
+- Between hazards and affected areas
+
+### File Naming Conventions
+
+- Files use **kebab-case** (lowercase, hyphens) — Obsidian compatible
+- Subdirectories: `locations/`, `npcs/`, `monsters/`, `hazards/`
+- Core files prefixed with numbers: `01-quest-hook.md`, `02-dm-background.md`
+- Stats-only files (monsters, NPCs) include full 5e stat blocks in Markdown tables
+
 ## Files
 
 - `progress.md` — tracks which paragraphs have been converted, which output files are complete
